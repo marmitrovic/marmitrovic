@@ -13,12 +13,6 @@ Focused on **C, Linux systems, and low-level programming**, with practical full-
 </div>
 
 ---
-
-[![push_swap](https://img.shields.io/badge/push__swap-Algorithm_&_Stacks-161B22?style=for-the-badge&logo=c&logoColor=A8B9CC)](https://github.com/LucasOU21/MarkoYLu/tree/main/push_swap)
----
-[![push_swap](https://img.shields.io/badge/push__swap-00599C?style=for-the-badge&logo=c&logoColor=white)](https://github.com/LucasOU21/MarkoYLu/tree/main/push_swap)
-
-
 ### Featured Projects
 
 #### Systems & C Programming
@@ -32,16 +26,14 @@ Focused on **C, Linux systems, and low-level programming**, with practical full-
 
 #### Web & Full-Stack Development
 
-| Project | Description | Live Link |
-| :--- | :--- | :--- |
 | Project | Description |
 | :--- | :--- |
-| [<img src="./assets/badges/sincro.png" width="75" alt="Sincro" />](https://github.com/marmitrovic/Sincro) | Healthcare appointment scheduling & telemedicine prototype built during a **Pfizer Hackathon 2026** |
-| [<img src="./assets/badges/mediscribe.png" width="75" alt="Mediscribe" />](https://github.com/marmitrovic/Frontend/tree/main/Mediscribe) | Medical workflow & documentation web application |
-| [<img src="./assets/badges/oldagram.png" width="75" alt="Oldagram" />](https://github.com/marmitrovic/Frontend/tree/main/Oldagram) | Interactive social feed clone with dynamic DOM rendering |
-| [<img src="./assets/badges/unit_converter.png" width="75" alt="Unit Converter" />](https://github.com/marmitrovic/Frontend/tree/main/unit-converter) | Real-time metric and imperial conversion tool for length, volume, and mass |
-| [<img src="./assets/badges/password_gen.png" width="75" alt="Password Generator" />](https://github.com/marmitrovic/Frontend/tree/main/Password-generator) | Customizable secure password generator with one-click clipboard copy |
-| [<img src="./assets/badges/calculator.png" width="75" alt="Calculator" />](https://github.com/marmitrovic/Frontend/tree/main/Calculator) | Interactive web calculator supporting chained arithmetic operations |
+| [<img src="./assets/badges/sincro.png" width="75" alt="Sincro" />](https://github.com/marmitrovic/Sincro) | Healthcare appointment scheduling & telemedicine prototype built during a **Pfizer Hackathon 2026** · [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://medsincro.netlify.app/) |
+| [<img src="./assets/badges/mediscribe.png" width="75" alt="Mediscribe" />](https://github.com/marmitrovic/Frontend/tree/main/Mediscribe) | Medical workflow & documentation web application · [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://mediscribe-mmitrovi.netlify.app/) |
+| [<img src="./assets/badges/oldagram.png" width="75" alt="Oldagram" />](https://github.com/marmitrovic/Frontend/tree/main/Oldagram) | Interactive social feed clone with dynamic DOM rendering · [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://mmitrovi-oldagram.netlify.app/) |
+| [<img src="./assets/badges/unit_converter.png" width="75" alt="Unit Converter" />](https://github.com/marmitrovic/Frontend/tree/main/unit-converter) | Real-time metric and imperial conversion tool for length, volume, and mass · [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://unit-converter-mmitrovi.netlify.app/) |
+| [<img src="./assets/badges/password_gen.png" width="75" alt="Password Generator" />](https://github.com/marmitrovic/Frontend/tree/main/Password-generator) | Customizable secure password generator with one-click clipboard copy · [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://password-generator-mmitrovi.netlify.app/) |
+| [<img src="./assets/badges/calculator.png" width="75" alt="Calculator" />](https://github.com/marmitrovic/Frontend/tree/main/Calculator) | Interactive web calculator supporting chained arithmetic operations · [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://calculator-mmitrovi.netlify.app/) |
 ---
 
 <div align="center">
