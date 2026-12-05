@@ -15,8 +15,8 @@ Focused on **C, Linux systems, and low-level programming**, with practical full-
 ---
 
 ### Featured Projects
-<h2 align="center">Featured Projects</h2> Core Stack
-<h3 align="center">Systems & C Programming</h3> Core Stack
+<h2 align="center">Featured Projects</h2>
+<h3 align="center">Systems & C Programming</h3>
 
 #### Systems & C Programming
 
