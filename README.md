@@ -19,11 +19,10 @@ Focused on **C, Linux systems, and low-level programming**, with practical full-
 
 | Project | Description |
 | :--- | :--- |
-| [<img src="./assets/badges/push_swape.png" width="75" alt="push_swap" />](https://github.com/LucasOU21/MarkoYLu/tree/main/push_swap) | Sorting algorithm optimization under strict instruction limits |
-| [<img src="./assets/badges/ft_printfe.png" width="75" alt="ft_printf" />](https://github.com/marmitrovic/printf) | Custom implementation of C's `printf` supporting variadic arguments and format specifiers |
-| [<img src="./assets/badges/get_next_linee.png" width="75" alt="Get_next_line" />](https://github.com/marmitrovic/gnl) | Line-by-line file descriptor reader using static variables and dynamic buffer management |
-| [<img src="./assets/badges/libfte.png" width="75" alt="Libft" />](https://github.com/marmitrovic/Libft) | Custom C standard library implementation from scratch |
-
+| [<img src="./assets/badges/push_swape.png" width="75" alt="push_swap" />](https://github.com/LucasOU21/MarkoYLu/tree/main/push_swap) | **push_swap** — sorting algorithm optimization under strict instruction limits |
+| [<img src="./assets/badges/ft_printfe.png" width="75" alt="ft_printf" />](https://github.com/marmitrovic/printf) | **ft_printf** — custom implementation of C's `printf` supporting variadic arguments and format specifiers |
+| [<img src="./assets/badges/get_next_linee.png" width="75" alt="Get_next_line" />](https://github.com/marmitrovic/gnl) | **get_next_line** — line-by-line file descriptor reader using static variables and dynamic buffer management |
+| [<img src="./assets/badges/libfte.png" width="75" alt="Libft" />](https://github.com/marmitrovic/Libft) | **Libft** — custom C standard library implementation from scratch |
 #### Web & Full-Stack Development
 
 | Project | Description | Live Link |
