@@ -17,4 +17,4 @@ Software Engineering student at **42 Madrid** & IT Systems student (**XTART FP**
 | **Systems / C** | [**Libft**](https://github.com/marmitrovic/Libft) | Custom C standard library implementation from scratch |
 | **Systems / C** | [**push_swap**](https://github.com/marmitrovic/push_swap) | Sorting algorithm optimization under strict instruction limits |
 | **Web / Frontend** | [**Oldagram**](https://github.com/marmitrovic/Frontend/tree/main/Oldagram) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://mmitrovi-oldagram.netlify.app/) |
-| **Web / Frontend** | [**Password-Generator**](https://github.com/marmitrovic/Frontend/tree/main/Password-generator) | [Live Demo](https://password-generator-mmitrovi.netlify.app/) |
+| **Web / Frontend** | [**Password-Generator**](https://github.com/marmitrovic/Frontend/tree/main/Password-generator) | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://password-generator-mmitrovi.netlify.app/) |
