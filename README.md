@@ -3,7 +3,7 @@
 # Marko Mitrovic
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mmitrovi/)
-[![Digital Card](https://img.shields.io/badge/Portfolio_&_Card-00C7B7?style=flat&logo=netlify&logoColor=white)](https://tvoj-link-za-personal.netlify.app/)
+[![Digital Card](https://img.shields.io/badge/Portfolio_&_Card-00C7B7?style=flat&logo=netlify&logoColor=white)](https://markomitrovic.netlify.app/)
 
 
 Software Engineering student at **42 Madrid** & IT Systems student (**XTART FP**)  
