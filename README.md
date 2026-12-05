@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi, I'm Marko
 
-<!--
-**marmitrovic/marmitrovic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student at **42 Madrid** & IT Systems student (**XTART FP**), focused on **C, Linux systems, and low-level programming**, with practical frontend experience.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Core Stack
+
+[![My Skills](https://skillicons.dev/icons?i=c,linux,bash,git,html,css,js,vite)](https://github.com/marmitrovic)
+
+---
+
+### Featured Projects
+
+| Category | Project | Stack & Live Link |
+| :--- | :--- | :--- |
+| **Systems / C** | [**Libft**](https://github.com/marmitrovic/Libft) | Custom C standard library implementation from scratch |
+| **Systems / C** | [**push_swap**](https://github.com/marmitrovic/push_swap) | Sorting algorithm optimization under strict instruction limits |
+| **Web / Frontend** | [**Oldagram**](https://github.com/marmitrovic/Frontend//Oldagram) | [![Live Demo](https://mmitrovi-oldagram.netlify.app/) |
+| **Web / Frontend** | [**Unit Converter**](https://github.com/Mitre341/Frontend/metric-imperial-converter) | [![Live Demo](https://password-generator-mmitrovi.netlify.app/)) |
