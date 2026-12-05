@@ -16,6 +16,7 @@ Focused on **C, Linux systems, and low-level programming**, with practical full-
 <h2 align="center">Featured Projects</h2>
 
 <h3 align="center">Systems & C Programming</h3>
+
 | Project | Description |
 | :--- | :--- |
 | [**push_swap**](https://github.com/LucasOU21/MarkoYLu/tree/main/push_swap) | Sorting algorithm optimization under strict instruction limits |
@@ -24,6 +25,7 @@ Focused on **C, Linux systems, and low-level programming**, with practical full-
 | [**Libft**](https://github.com/marmitrovic/Libft) | Custom C standard library implementation from scratch |
 
 <h3 align="center">Web & Full-Stack Development</h3>
+
 | Project | Description | Live Link |
 | :--- | :--- | :--- |
 | [**Sincro**](https://github.com/marmitrovic/Sincro) | Healthcare appointment scheduling & telemedicine prototype built during a Pfizer HACKATON 2026 | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://medsincro.netlify.app/) |
