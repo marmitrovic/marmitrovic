@@ -1,4 +1,4 @@
-# Marko Mitrovic
+<h1 align="center"> Marko Mitrovic </h1>
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mmitrovi/)
@@ -8,13 +8,15 @@ Focused on **C, Linux systems, and low-level programming**, with practical full-
 
 ---
 
-### Core Stack
+<h2 align="center">Core Stack</h2> Core Stack
 
 [![My Skills](https://skillicons.dev/icons?i=c,linux,bash,git,html,css,js,nodejs,vite)](https://github.com/marmitrovic)
 
 ---
 
 ### Featured Projects
+<h2 align="center">Featured Projects</h2> Core Stack
+<h3 align="center">Systems & C Programming</h3> Core Stack
 
 #### Systems & C Programming
 
