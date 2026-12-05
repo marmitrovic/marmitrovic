@@ -17,4 +17,4 @@ Software Engineering student at **42 Madrid** & IT Systems student (**XTART FP**
 | **Systems / C** | [**Libft**](https://github.com/marmitrovic/Libft) | Custom C standard library implementation from scratch |
 | **Systems / C** | [**push_swap**](https://github.com/marmitrovic/push_swap) | Sorting algorithm optimization under strict instruction limits |
 | **Web / Frontend** | [**Oldagram**](https://github.com/marmitrovic/Frontend//Oldagram) | [![Live Demo](https://mmitrovi-oldagram.netlify.app/) |
-| **Web / Frontend** | [**Unit Converter**](https://github.com/Mitre341/Frontend/metric-imperial-converter) | [![Live Demo](https://password-generator-mmitrovi.netlify.app/)) |
+| **Web / Frontend** | [**Unit Converter**](https://github.com/Mitre341/Frontend/metric-imperial-converter) | [![Live Demo](https://mmitrovi-oldagram.netlify.app/)) |
