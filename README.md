@@ -1,7 +1,6 @@
 ### Marko Mitrovic
 
-[![LinkedIn](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://www.linkedin.com/in/mmitrovi/) |
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mmitrovi/)
 
 Software Engineering student at **42 Madrid** & IT Systems student (**XTART FP**), focused on **C, Linux systems, and low-level programming**, with practical frontend experience.
 
