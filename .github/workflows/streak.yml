@@ -1,0 +1,26 @@
+name: Update GitHub Streak
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # Pokreće se automatski jednom dnevno u ponoć
+  workflow_dispatch: # Omogućava ti da ga pokreneš ručno na dugme odmah
+
+permissions:
+  contents: write
+
+jobs:
+  update-streak:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate Streak SVG
+        run: |
+          mkdir -p assets
+          curl -s "https://streak-stats.demolab.com?user=marmitrovic&theme=github-dark-blue&hide_border=true" -o assets/streak.svg
+      - name: Commit & Push SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/streak.svg
+          git diff --staged --quiet || git commit -m "Update streak stats"
+          git push
