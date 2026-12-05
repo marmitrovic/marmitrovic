@@ -18,7 +18,7 @@ Focused on **C, Linux systems, and low-level programming**, with practical full-
 #### Systems & C Programming
 
 | Project | Description |
-| :--- | :------ |
+| :--- | :--- |
 | [**push_swap**](https://github.com/LucasOU21/MarkoYLu/tree/main/push_swap) | Sorting algorithm optimization under strict instruction limits |
 | [**printf**](https://github.com/marmitrovic/printf) | Custom implementation of C's `printf` supporting variadic arguments and format specifiers |
 | [**Get_next_line**](https://github.com/marmitrovic/gnl) | Line-by-line file descriptor reader using static variables and dynamic buffer management |
