@@ -25,22 +25,23 @@ Focused on **C, Linux systems, and low-level programming**, with practical full-
 
 | Project | Description |
 | :--- | :--- |
-| [**push_swap**](https://github.com/LucasOU21/MarkoYLu/tree/main/push_swap) | Sorting algorithm optimization under strict instruction limits |
-| [**printf**](https://github.com/marmitrovic/printf) | Custom implementation of C's `printf` supporting variadic arguments and format specifiers |
-| [**Get_next_line**](https://github.com/marmitrovic/gnl) | Line-by-line file descriptor reader using static variables and dynamic buffer management |
-| [**Libft**](https://github.com/marmitrovic/Libft) | Custom C standard library implementation from scratch |
+| [<img src="./assets/badges/push_swape.png" width="75" alt="push_swap" />](https://github.com/LucasOU21/MarkoYLu/tree/main/push_swap) | Sorting algorithm optimization under strict instruction limits |
+| [<img src="./assets/badges/ft_printfe.png" width="75" alt="ft_printf" />](https://github.com/marmitrovic/printf) | Custom implementation of C's `printf` supporting variadic arguments and format specifiers |
+| [<img src="./assets/badges/get_next_linee.png" width="75" alt="Get_next_line" />](https://github.com/marmitrovic/gnl) | Line-by-line file descriptor reader using static variables and dynamic buffer management |
+| [<img src="./assets/badges/libfte.png" width="75" alt="Libft" />](https://github.com/marmitrovic/Libft) | Custom C standard library implementation from scratch |
 
 #### Web & Full-Stack Development
 
 | Project | Description | Live Link |
 | :--- | :--- | :--- |
-| [**Sincro**](https://github.com/marmitrovic/Sincro) | Healthcare appointment scheduling & telemedicine prototype built during a **Pfizer Hackathon 2026** | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://medsincro.netlify.app/) |
-| [**Mediscribe**](https://github.com/marmitrovic/Frontend/tree/main/Mediscribe) | Medical workflow & documentation web application | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://mediscribe-mmitrovi.netlify.app/) |
-| [**Oldagram**](https://github.com/marmitrovic/Frontend/tree/main/Oldagram) | Interactive social feed clone with dynamic DOM rendering | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://mmitrovi-oldagram.netlify.app/) |
-| [**Unit Converter**](https://github.com/marmitrovic/Frontend/tree/main/unit-converter) | Real-time metric and imperial conversion tool for length, volume, and mass | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://unit-converter-mmitrovi.netlify.app/) |
-| [**Password Generator**](https://github.com/marmitrovic/Frontend/tree/main/Password-generator) | Customizable secure password generator with one-click clipboard copy | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://password-generator-mmitrovi.netlify.app/) |
-| [**Calculator**](https://github.com/marmitrovic/Frontend/tree/main/Calculator) | Interactive web calculator supporting chained arithmetic operations | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://calculator-mmitrovi.netlify.app/) |
-
+| Project | Description |
+| :--- | :--- |
+| [<img src="./assets/badges/sincro.png" width="75" alt="Sincro" />](https://github.com/marmitrovic/Sincro) | Healthcare appointment scheduling & telemedicine prototype built during a **Pfizer Hackathon 2026** |
+| [<img src="./assets/badges/mediscribe.png" width="75" alt="Mediscribe" />](https://github.com/marmitrovic/Frontend/tree/main/Mediscribe) | Medical workflow & documentation web application |
+| [<img src="./assets/badges/oldagram.png" width="75" alt="Oldagram" />](https://github.com/marmitrovic/Frontend/tree/main/Oldagram) | Interactive social feed clone with dynamic DOM rendering |
+| [<img src="./assets/badges/unit_converter.png" width="75" alt="Unit Converter" />](https://github.com/marmitrovic/Frontend/tree/main/unit-converter) | Real-time metric and imperial conversion tool for length, volume, and mass |
+| [<img src="./assets/badges/password_gen.png" width="75" alt="Password Generator" />](https://github.com/marmitrovic/Frontend/tree/main/Password-generator) | Customizable secure password generator with one-click clipboard copy |
+| [<img src="./assets/badges/calculator.png" width="75" alt="Calculator" />](https://github.com/marmitrovic/Frontend/tree/main/Calculator) | Interactive web calculator supporting chained arithmetic operations |
 ---
 
 <div align="center">
