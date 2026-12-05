@@ -14,6 +14,11 @@ Focused on **C, Linux systems, and low-level programming**, with practical full-
 
 ---
 
+[![push_swap](https://img.shields.io/badge/push__swap-Algorithm_&_Stacks-161B22?style=for-the-badge&logo=c&logoColor=A8B9CC)](https://github.com/LucasOU21/MarkoYLu/tree/main/push_swap)
+---
+[![push_swap](https://img.shields.io/badge/push__swap-00599C?style=for-the-badge&logo=c&logoColor=white)](https://github.com/LucasOU21/MarkoYLu/tree/main/push_swap)
+
+
 ### Featured Projects
 
 #### Systems & C Programming
