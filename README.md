@@ -29,7 +29,7 @@ Focused on **C, Linux systems, and low-level programming**, with practical full-
 
 | Project | Description | Live Link |
 | :--- | :--- | :--- |
-| [**Sincro**](https://github.com/marmitrovic/Sincro) | Healthcare appointment scheduling & telemedicine prototype built during a Madrid hackathon | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://medsincro.netlify.app/) |
+| [**Sincro**](https://github.com/marmitrovic/Sincro) | Healthcare appointment scheduling & telemedicine prototype built during a Pfizer HACKATON 2026 | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://medsincro.netlify.app/) |
 | [**Mediscribe**](https://github.com/marmitrovic/Frontend/tree/main/Mediscribe) | Medical workflow & documentation web application | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://mediscribe-mmitrovi.netlify.app/) |
 | [**Oldagram**](https://github.com/marmitrovic/Frontend/tree/main/Oldagram) | Interactive social feed clone with dynamic DOM rendering | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://oldagram-mmitrovi.netlify.app/) |
 | [**Unit Converter**](https://github.com/marmitrovic/Frontend/tree/main/unit-converter) | Real-time metric and imperial conversion tool for length, volume, and mass | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://unit-converter-mmitrovi.netlify.app/) |
