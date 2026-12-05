@@ -18,6 +18,25 @@ with practical frontend experience.
 
 ### Featured Projects
 
+
+
+<p align="left">
+  <a href="https://github.com/LucasOU21/MarkoYLu/tree/main/push_swap">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=marmitrovic&repo=Libft&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117&border_color=30363d" alt="push_swap" />
+  </a>
+  <a href="https://github.com/marmitrovic/printf">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=marmitrovic&repo=printf&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117&border_color=30363d" alt="printf" />
+  </a>
+  <a href="https://github.com/marmitrovic/gnl">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=marmitrovic&repo=gnl&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117&border_color=30363d" alt="get_next_line" />
+  </a>
+  <a href="https://github.com/marmitrovic/Libft">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=marmitrovic&repo=Libft&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117&border_color=30363d" alt="Libft" />
+  </a>
+</p>
+
+### Featured Projects
+
 | Category | Project | Stack & Live Link |
 | :--- | :--- | :--- |
 | **Systems / C** | [**push_swap**](https://github.com/LucasOU21/MarkoYLu/tree/main/push_swap) | Sorting algorithm optimization under strict instruction limits |
