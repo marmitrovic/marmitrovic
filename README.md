@@ -35,3 +35,11 @@ Focused on **C, Linux systems, and low-level programming**, with practical full-
 | [**Unit Converter**](https://github.com/marmitrovic/Frontend/tree/main/unit-converter) | Real-time metric and imperial conversion tool for length, volume, and mass | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://unit-converter-mmitrovi.netlify.app/) |
 | [**Password Generator**](https://github.com/marmitrovic/Frontend/tree/main/Password-generator) | Customizable secure password generator with one-click clipboard copy | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://password-generator-mmitrovi.netlify.app/) |
 | [**Calculator**](https://github.com/marmitrovic/Frontend/tree/main/Calculator) | Interactive web calculator supporting chained arithmetic operations | [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://calculator-mmitrovi.netlify.app/) |
+
+
+
+## GitHub Activity
+
+<p align="left">
+  <img src="./assets/streak.svg" alt="GitHub Streak" />
+</p>
