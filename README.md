@@ -8,11 +8,10 @@ Focused on **C, Linux systems, and low-level programming**, with practical full-
 
 ---
 
-<h2 align="center">Core Stack</h2> Core Stack
+<h2 align="center">Core Stack</h2>
 
 [![My Skills](https://skillicons.dev/icons?i=c,linux,bash,git,html,css,js,nodejs,vite)](https://github.com/marmitrovic)
 
----
 <h2 align="center">Featured Projects</h2>
 
 <h3 align="center">Systems & C Programming</h3>
