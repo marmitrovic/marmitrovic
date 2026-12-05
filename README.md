@@ -38,8 +38,7 @@ Focused on **C, Linux systems, and low-level programming**, with practical full-
 
 
 
-## GitHub Activity
-
-<p align="left">
+<h3 align="center">GitHub Activity</h3>
+<p align="center">
   <img src="./assets/streak.svg" alt="GitHub Streak" />
 </p>
