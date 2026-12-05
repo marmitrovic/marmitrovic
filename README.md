@@ -3,12 +3,13 @@
 # Marko Mitrovic
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mmitrovi/)
+[![Digital Card](https://img.shields.io/badge/Portfolio_&_Card-00C7B7?style=flat&logo=netlify&logoColor=white)](https://tvoj-link-za-personal.netlify.app/)
+
 
 Software Engineering student at **42 Madrid** & IT Systems student (**XTART FP**)  
 Focused on **C, Linux systems, and low-level programming**, with practical full-stack and frontend experience.
 
 [![Core Stack](https://skillicons.dev/icons?i=c,linux,bash,git,html,css,js,nodejs,vite)](https://github.com/marmitrovic)
-[![Digital Card](https://img.shields.io/badge/Portfolio_&_Card-00C7B7?style=flat&logo=netlify&logoColor=white)](https://tvoj-link-za-personal.netlify.app/)
 </div>
 
 ---
